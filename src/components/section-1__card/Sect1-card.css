@@ -1,0 +1,54 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  color: inherit;
+}
+.user-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    height: 500px;
+    padding-top: 35px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.user-card:hover{
+box-shadow: 0 0 5px #0000009b;
+transform: scale(1.05);
+opacity: 90%;
+cursor: pointer;
+}
+.user-card img{
+  width: 85%;
+}
+.user-name{
+font-weight: 900;
+font-style: Black;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+margin-top: 40px;
+}
+.user-role{
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+opacity: 50%;
+margin-top: 22px;
+}
+.user-direction{
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+opacity: 50%;
+margin-top: 6px;
+}
